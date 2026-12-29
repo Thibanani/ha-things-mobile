@@ -24,8 +24,6 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # No logo is shipped: the Things Mobile brand is not ours.
-          ignore: brands
 
   tests:
     name: Tests

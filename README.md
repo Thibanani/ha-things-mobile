@@ -4,7 +4,7 @@ Intégration personnalisée qui affiche dans Home Assistant le crédit et la con
 
 Elle ne fait que **lire** vos données : elle ne peut ni recharger, ni bloquer, ni désactiver une SIM.
 
-> Projet non officiel, sans lien avec Things Mobile.
+> Projet non officiel, sans lien avec Things Mobile. Le nom et le logo appartiennent à Things Mobile.
 
 ## Capteurs
 
