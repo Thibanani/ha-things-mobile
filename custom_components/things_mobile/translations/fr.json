@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Things Mobile",
+        "description": "Saisissez l'identifiant du portail Things Mobile et le jeton créé dans la section Profil.",
+        "data": {
+          "username": "Identifiant Things Mobile",
+          "token": "Jeton API"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Jeton refusé",
+        "description": "Things Mobile a refusé l'identifiant ou le jeton. Saisissez un nouveau jeton.",
+        "data": {
+          "token": "Jeton API"
+        }
+      },
+      "reconfigure": {
+        "title": "Changer le jeton",
+        "data": {
+          "token": "Jeton API"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Identifiant ou jeton refusé",
+      "cannot_connect": "Things Mobile ne répond pas ou a renvoyé une erreur"
+    },
+    "abort": {
+      "already_configured": "Ce compte est déjà configuré",
+      "reauth_successful": "Jeton mis à jour",
+      "reconfigure_successful": "Jeton mis à jour"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Things Mobile",
+        "data": {
+          "interval_minutes": "Intervalle de mise à jour"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "credit": {
+        "name": "Crédit"
+      },
+      "balance": {
+        "name": "Données restantes"
+      },
+      "daily": {
+        "name": "Consommation du jour"
+      },
+      "monthly": {
+        "name": "Consommation du mois"
+      },
+      "status": {
+        "name": "Statut"
+      },
+      "last_connection": {
+        "name": "Dernière connexion"
+      },
+      "plan": {
+        "name": "Forfait"
+      }
+    }
+  }
+}

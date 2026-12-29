@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Things Mobile",
+        "description": "Enter your Things Mobile portal username and the token created in the Profile section.",
+        "data": {
+          "username": "Things Mobile username",
+          "token": "API token"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Token rejected",
+        "description": "Things Mobile rejected the username or token. Enter a new token.",
+        "data": {
+          "token": "API token"
+        }
+      },
+      "reconfigure": {
+        "title": "Change token",
+        "data": {
+          "token": "API token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Username or token rejected",
+      "cannot_connect": "Things Mobile did not respond or returned an error"
+    },
+    "abort": {
+      "already_configured": "This account is already configured",
+      "reauth_successful": "Token updated",
+      "reconfigure_successful": "Token updated"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Things Mobile",
+        "data": {
+          "interval_minutes": "Update interval"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "credit": {
+        "name": "Credit"
+      },
+      "balance": {
+        "name": "Remaining data"
+      },
+      "daily": {
+        "name": "Usage today"
+      },
+      "monthly": {
+        "name": "Usage this month"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "last_connection": {
+        "name": "Last connection"
+      },
+      "plan": {
+        "name": "Plan"
+      }
+    }
+  }
+}
